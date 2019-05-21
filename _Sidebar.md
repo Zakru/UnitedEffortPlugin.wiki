@@ -2,4 +2,4 @@
 
 # Configuration
 
-[[config.yml options]]
+* [[config.yml options]]
